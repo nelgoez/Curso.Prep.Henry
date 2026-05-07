@@ -42,8 +42,9 @@ function multiplicarNumeroDesconocidoPorCinco(objetoMisterioso) {
   return objetoMisterioso.numeroMisterioso * 5;
 }
 
-function eliminarPropiedad(objeto, propiedad) {
-  // Elimina la propiedad "propiedad" de "objeto"
+function eliminarPropiedad(objeto, unaPropiedad) {
+  // Elimina la propiedad de objeto cuyo nombre está pasado por el parametro unaPropiedad 
+  // tip: tenes que usar bracket notation
   // Devuelve el objeto
   // Tu código:
   delete objeto[propiedad];
@@ -70,8 +71,9 @@ function tieneEmail(usuario) {
 }
 
 
+
 function tienePropiedad(objeto, propiedad) {
-  // Devuelve "true" si el objeto tiene el valor del argumento "propiedad"
+  // Devuelve "true" si el objeto (parámetro "objeto") tiene una propiedad (key) cuyo nombre es igual al valor del argumento "propiedad"
   // "propiedad" es un string
   // De lo contrario, devuelve "false"
   // Tu código:

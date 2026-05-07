@@ -69,6 +69,7 @@ function filter(array) {
 
 module.exports = {
   mayuscula,
+  mayuscula,
   invocarCallback,
   operacionMatematica,
   sumarArray,
